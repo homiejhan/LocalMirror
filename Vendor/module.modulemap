@@ -1,0 +1,5 @@
+module CAirPlay {
+  header "uxplay/raop.h"
+  header "uxplay/dnssd.h"
+  export *
+}
