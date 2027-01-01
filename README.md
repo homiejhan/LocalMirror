@@ -24,8 +24,7 @@ show a black picture because of copy protection.
 - **Only your iPhone.** A new iPhone needs the code. Known iPhones are listed in
   `~/Library/Application Support/LocalMirror/airplay.json`. Delete it to make every iPhone ask again.
 
-AirPlay isn't a public standard. The receiving part comes from UxPlay, so an iOS update could break it, and
-LocalMirror has to follow UxPlay's GPL-3.0 license if it is shared. See `Vendor/README.md`.
+AirPlay isn't a public standard. The receiving part comes from UxPlay, so an iOS update could break it.
 
 This needs an Apple silicon Mac with macOS 26, Apple's Command Line Tools and Homebrew.
 
@@ -71,3 +70,8 @@ apps should still connect and show "Direct Wi-Fi".
 | `iPhoneApp` | iPhone app for the wireless connection. Finds the Mac and connects |
 | `Tests` | Test programs and the fake phone |
 | `toolchain` | Workaround for a faulty Command Line Tools install, applied only to this project's builds |
+
+## License
+
+GPL-3.0, because LocalMirror includes UxPlay's AirPlay library. See `LICENSE`, and `Vendor/README.md` for
+where that library comes from and the unclear legal status of its FairPlay part.
